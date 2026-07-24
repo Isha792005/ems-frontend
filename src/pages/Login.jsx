@@ -36,7 +36,14 @@ export default function Login() {
             navigate("/dashboard");
 
         } catch (error) {
-            console.log(error.message);
+           console.log(error);
+
+           console.log(error.response);
+
+           console.log(error.response?.data);
+
+           console.log(error.code);
+
             alert("Login failed");
         }
     };
